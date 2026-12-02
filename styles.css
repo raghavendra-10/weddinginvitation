@@ -186,18 +186,18 @@ section{padding:clamp(3.4rem,8vw,5.5rem) clamp(1.1rem,5vw,2rem)}
 @keyframes cue{0%,100%{transform:scaleY(.4);opacity:.4;transform-origin:top}50%{transform:scaleY(1);opacity:1;transform-origin:top}}
 
 /* ---------- COUPLE ---------- */
-.couple-grid{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:clamp(1rem,4vw,2.4rem);max-width:980px;margin:0 auto}
-.person{text-align:center}
-.person-photo{width:min(320px,80vw);aspect-ratio:3/4;margin:0 auto 1.1rem;border-radius:200px 200px 14px 14px;overflow:hidden;
-  border:1px solid var(--gold-lite);box-shadow:0 18px 40px var(--shadow),inset 0 0 0 5px rgba(255,255,255,.5)}
-.person-photo img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform 6s ease}
-.person:hover .person-photo img{transform:scale(1.07)}
-.person-name{font-family:var(--name);font-weight:400;font-size:clamp(2rem,6.6vw,2.7rem);color:var(--green-deep);line-height:1.08;padding:0 .08em;width:100%;overflow-wrap:break-word}
-.person-qual{font-family:var(--caps);letter-spacing:.2em;font-size:.74rem;color:var(--gold);text-transform:uppercase;margin:.3rem 0 .6rem}
-.person-parents{color:var(--ink-soft);font-size:1.14rem;line-height:1.55}
+.couple-feature{width:min(460px,88vw);margin:0 auto 1.8rem}
+.couple-photo{aspect-ratio:4/5;border-radius:230px 230px 16px 16px;overflow:hidden;
+  border:1px solid var(--gold-lite);box-shadow:0 22px 46px var(--shadow),inset 0 0 0 5px rgba(255,255,255,.5)}
+.couple-photo img{width:100%;height:100%;object-fit:cover;object-position:center;transition:transform 6s ease}
+.couple-feature:hover .couple-photo img{transform:scale(1.06)}
+.couple-names{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;
+  gap:clamp(1rem,4vw,2.4rem);max-width:900px;margin:0 auto;text-align:center}
+.pair{text-align:center}
+.person-name{font-family:var(--name);font-weight:400;font-size:clamp(2rem,6.6vw,2.7rem);color:var(--green-deep);line-height:1.08;padding:0 .08em;overflow-wrap:break-word}
+.person-parents{color:var(--ink-soft);font-size:1.14rem;line-height:1.55;margin-top:.3rem}
 .person-parents small{font-size:.96rem;opacity:.85}
-.couple-amp{font-family:var(--name);font-size:3.4rem;color:var(--rose);text-align:center;justify-self:center}
-.couple-amp span{display:inline-block;animation:beat 1.8s infinite}
+.couple-amp{font-family:var(--name);font-size:3.4rem;color:var(--rose);line-height:1;justify-self:center}
 
 /* ---------- SCRATCH (heart) ---------- */
 .scratch-sec{background:radial-gradient(90% 60% at 50% 0,rgba(111,125,79,.12),transparent 70%)}
@@ -256,9 +256,10 @@ section{padding:clamp(3.4rem,8vw,5.5rem) clamp(1.1rem,5vw,2rem)}
 .event-where{color:var(--ink-soft);font-size:1.06rem;font-style:italic}
 
 /* ---------- GALLERY ---------- */
-.gal-grid{max-width:900px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:.7rem}
+.gal-grid{max-width:760px;margin:0 auto;display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem}
 .gal-grid figure{overflow:hidden;border-radius:12px;aspect-ratio:3/4;border:1px solid var(--gold-lite);box-shadow:0 10px 24px var(--shadow)}
-.gal-grid img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform 4s ease}
+.gal-grid figure.wide{grid-column:1 / -1;aspect-ratio:16/10}
+.gal-grid img{width:100%;height:100%;object-fit:cover;object-position:center;transition:transform 4s ease}
 .gal-grid figure:hover img{transform:scale(1.08)}
 
 /* ---------- VENUE (plain, centred — no card box, as in the reel) ---------- */
@@ -277,7 +278,7 @@ section{padding:clamp(3.4rem,8vw,5.5rem) clamp(1.1rem,5vw,2rem)}
 .foot-thanks{font-style:italic;color:var(--green);font-size:1.18rem;margin-top:1rem}
 
 @media(max-width:720px){
-  .couple-grid{grid-template-columns:1fr;gap:1.3rem}
+  .couple-names{grid-template-columns:1fr;gap:1.1rem}
   .gal-grid{grid-template-columns:repeat(2,1fr)}
   .hero{padding:6.4rem 1.6rem 14rem}
   .tail{height:clamp(200px,40vh,330px)}
